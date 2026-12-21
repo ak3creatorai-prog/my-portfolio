@@ -70,7 +70,7 @@ function HeroMesh() {
           strokeWidth="1.4"
           pathLength={1}
           initial={reduce ? false : { opacity: 0, pathOffset: 1 }}
-          animate={{ opacity: 0.3, pathOffset: 0 }}
+          animate={{ opacity: 0.06, pathOffset: 0 }}
           transition={{
             duration: 1.3,
             delay: i * 0.035,
